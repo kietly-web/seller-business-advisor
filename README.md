@@ -45,7 +45,7 @@ seller-business-advisor/
 │   │   └── src/golden/        22 fixed scenarios with known right answers, run on every change
 │   ├── llm/                   Claude integration: what we send, the prompt, and the checks on what comes back
 │   │   ├── src/prompts/       Versioned prompts (explain.v1)
-│   │   └── src/eval/          The paid live test, run only on request or nightly
+│   │   └── src/eval/          The paid live test, run only on request
 │   └── shared/                Tiny helpers used everywhere: ID types, Vietnam dates and weeks, money formatting
 │
 ├── docs/                      Everything written down (index: docs/README.md)
