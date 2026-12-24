@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 06/11/2026 (Google sign-in, setup register) · Update this file in every slice PR (see `CLAUDE.md`, "How we work"). It is the hand-off note for any agent or person joining the work: read it after `CLAUDE.md` and before starting anything.
+Last updated: 24/12/2026 (nightly LLM eval removed) · Update this file in every slice PR (see `CLAUDE.md`, "How we work"). It is the hand-off note for any agent or person joining the work: read it after `CLAUDE.md` and before starting anything.
 
 Decisions and trade-offs so far are summarised for BA readers in [case-study.md](case-study.md); every document is indexed in [README.md](README.md).
 
@@ -42,8 +42,8 @@ Known gaps and their fixes are tracked in [SETUP.md §3](SETUP.md#3-known-gaps-b
 
 | PR | What | Action |
 | --- | --- | --- |
-| #22 | Dependabot minor/patch group | Merge if CI is green |
-| (this slice) | Google sign-in and setup register, `SA-105-google-sign-in` | Merge when CI is green |
+| #38, #39 | Dependabot: npm minor/patch group, `actions/setup-node` | Owner to review |
+| (this slice) | Stop the nightly LLM eval, which failed and emailed every night without its key, `SA-404-stop-nightly-llm-eval` | Merge when CI is green |
 
 ## Waiting on the owner
 

@@ -118,7 +118,7 @@ The model never queries the database. It picks one **query template** from a fix
 | Human review, 20 cards, 1–5 on clarity, correctness of meaning, tone | Before any prompt or model change merges | Mean ≥ 4.0, no card below 3 |
 | In-product explanation rating | Continuous | ≥ 4.0 (success metric) |
 
-The live CI eval costs money, so it only runs on PRs labelled `llm-eval` and nightly on `main`, using a separate API key with a monthly spend limit (`.github/workflows/llm-eval.yml`, secret `ANTHROPIC_API_KEY_EVAL`, test `packages/llm/src/eval/live.test.ts`). Offline, the same validation runs in every CI build against a fake transport, including adversarial product names.
+The live CI eval costs money, so it only runs on PRs labelled `llm-eval` or when started manually, using a separate API key with a monthly spend limit (`.github/workflows/llm-eval.yml`, secret `ANTHROPIC_API_KEY_EVAL`, test `packages/llm/src/eval/live.test.ts`). Offline, the same validation runs in every CI build against a fake transport, including adversarial product names.
 
 Configuration: the app uses Claude only when both `ANTHROPIC_API_KEY` and `LLM_MODEL_EXPLAIN` are set; otherwise every card uses its template (`apps/web/server/llm-config.ts`).
 
